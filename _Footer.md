@@ -1,0 +1,1 @@
+Alcanzamos al conocimiento general, toda la información incluida en el presente wiki¡
